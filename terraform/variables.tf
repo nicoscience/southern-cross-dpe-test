@@ -1,7 +1,7 @@
 variable "organization_name" { type = string }
-variable "account_name"      { type = string }
-variable "private_key_path"  { type = string }
-variable "demo_user"         { type = string }   # your Snowflake login name
+variable "account_name" { type = string }
+variable "private_key_path" { type = string }
+variable "demo_user" { type = string } # your Snowflake login name
 
 variable "environments" {
   type    = list(string)
@@ -9,6 +9,6 @@ variable "environments" {
 }
 
 variable "public_keys" {
-  type        = map(string)   # DEV_DEPLOYER, DEV_LOADER, PROD_DEPLOYER, PROD_LOADER
+  type        = map(string) # DEV_DEPLOYER, DEV_LOADER, PROD_DEPLOYER, PROD_LOADER
   description = "Single-line RSA public keys for service users"
 }
